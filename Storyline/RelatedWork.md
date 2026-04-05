@@ -1,0 +1,1 @@
+{{Related-work survey: group by topic or methodology; each entry links to the corresponding note under ResearchNotes/RelatedPapers/, and marks its relation to this project (inspiration / comparison target / differentiation)}}
